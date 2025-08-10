@@ -15,7 +15,7 @@ const Button: React.FC<React.PropsWithChildren<IButtonProps>> = (props) => {
             type={type}
             className={clsx(
                 className,
-                `[&>svg]:size-5 [&>svg]:stroke-1 flex items-center gap-x-2 text-white px-4 py-2 rounded hover:cursor-pointer`,
+                `[&>svg]:size-5 [&>svg]:stroke-1 flex items-center gap-x-2 text-white px-4 py-2 rounded hover:cursor-pointer hover:opacity-80 active:scale-95 transition duration-150 ease-in-out`,
             )}>
             {children}
         </button>
