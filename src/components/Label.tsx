@@ -5,7 +5,7 @@ interface ILabelProps {
     htmlFor?: string;
 }
 
-const Button: React.FC<React.PropsWithChildren<ILabelProps>> = (props) => {
+const Label: React.FC<React.PropsWithChildren<ILabelProps>> = (props) => {
     const { value, children } = props;
     return (
         <label className={'text-slate-600 mb-1 block'} {...props}>
@@ -14,4 +14,4 @@ const Button: React.FC<React.PropsWithChildren<ILabelProps>> = (props) => {
     );
 };
 
-export default Button;
+export default Label;
